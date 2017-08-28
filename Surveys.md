@@ -2,12 +2,12 @@
 * 	Admin can create new survey
 * 	View existing survey
 * 	Update and delete survey
-1. There are two type of survey
-* 	Normal survey
-1. This survey is shown to field worker directly
-* 	Nested Survey
-1. This type of survey is not show to filed worker
-1. For the conditional question nested survey will be used
+* There are two type of survey
+1. 	Normal survey
+* This survey is shown to field worker directly
+2. 	Nested Survey
+*  This type of survey is not show to filed worker
+*  For the conditional question nested survey will be used
 
 
 ***
